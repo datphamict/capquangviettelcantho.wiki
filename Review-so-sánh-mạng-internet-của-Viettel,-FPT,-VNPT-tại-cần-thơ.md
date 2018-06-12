@@ -38,3 +38,5 @@ Mạng VNPT Cần Thơ:
     Mạng Viettel Cần Thơ: Đây là thế mạnh, thời gian xử lý sự cố nhanh, thái độ kỹ thuật viên tốt
     Mạng FPT:  xử lý sự cố rất nhanh thái độ tốt
     Mạng VNPT: Thời gian đáp ứng trung bình, thái độ chăm sóc khách hàng trước kia thì quá tệ, tuy nhiên thời gian gần đây có cải tiến nhiều
+
+Đăng ký Cáp Quang Viettel Cần Thơ  [https://viettelcantho-ca.vn/](https://viettelcantho-ca.vn/)
