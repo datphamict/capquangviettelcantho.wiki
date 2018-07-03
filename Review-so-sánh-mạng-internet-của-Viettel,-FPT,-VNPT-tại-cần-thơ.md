@@ -45,3 +45,5 @@ Mạng VNPT Cần Thơ:
 </ul>
 
 Tìm hiểu thêm ở [https://viettelcantho-ca.vn/](https://viettelcantho-ca.vn/)
+
+[Chữ ký số viettel cần thơ](https://viettelcantho-ca.vn/cap-quang-viettel-can-tho/lap-mang-viettel-can-tho)
